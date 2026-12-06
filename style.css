@@ -1,0 +1,177 @@
+@font-face {
+    font-family: "Roboto";
+    src: url("./fonts/Roboto-VariableFont_wdth,wght.ttf");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2937;
+    padding: 20px 150px;
+}
+
+.header ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header a {
+    text-decoration: none;
+    color: white;
+}
+
+.header h2 {
+    color: white;
+    margin: 0;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2937;
+    padding: 80px 150px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #f9faf8;
+    margin: 0;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.hero-image {
+    width: 400px;
+    height: 180px;
+    background-color: #6b7280;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.hero button {
+    background-color: #3882f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.information {
+    text-align: center;
+    padding: 40px 0 80px;
+}
+
+.information h2 {
+    font-size: 32px;
+    color: #1f2937;
+}
+
+.info-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.info {
+    width: 150px;
+}
+
+.info p {
+    color: #4b5563;
+    font-size: 16px;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #3882f6;
+    border-radius: 12px;
+}
+
+.quote-section {
+    background-color: #e5e7eb;
+    padding: 80px 0;
+}
+
+.quote {
+    width: 800px;
+    margin: 0 auto;
+}
+
+.quote p {
+    font-size: 28px;
+    font-style: italic;
+    color: #1f2937;
+    margin: 0;
+}
+
+.quote h3 {
+    text-align: right;
+    color: #1f2937;
+    font-size: 18px;
+}
+
+.action-section {
+    background-color: #3882f6;
+    margin: 70px 150px;
+    padding: 40px 80px;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.action-section button {
+    background-color: #3882f6;
+    color: white;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 8px 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.action-text h2 {
+    color: white;
+    font-size: 18px;
+    margin: 0;
+}
+
+.action-text p {
+    color: white;
+    margin: 0;
+}
+
+footer {
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
